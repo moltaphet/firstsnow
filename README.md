@@ -4,6 +4,8 @@ A gift that waits for snow. Lock money for someone and pick their city. The firs
 reports falling snow, a [Primus](https://primuslabs.xyz) zkTLS proof of the report opens the gift
 and the money goes to them. If no snow falls by the date you chose, it comes back to you.
 
+Live: **https://firstsnow-gray.vercel.app** (BNB Smart Chain testnet)
+
 Status: works end to end on a local chain with real weather and a stand-in signer. Real proofs from
 Primus's production attestor pass the contract tests. The contract is on BNB Smart Chain testnet at
 [`0x60759bec56971061fdbaff1184338445e210e1da`](https://testnet.bscscan.com/address/0x60759bec56971061fdbaff1184338445e210e1da);
