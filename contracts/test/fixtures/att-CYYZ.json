@@ -1,0 +1,29 @@
+{
+  "recipient": "0xA17CBCC5247856d538290DE3bf2016189dCef259",
+  "request": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=CYYZ&format=json&date=20261225_1120",
+    "header": "",
+    "method": "GET",
+    "body": ""
+  },
+  "reponseResolve": [
+    {
+      "keyName": "raw",
+      "parseType": "",
+      "parsePath": "$[0].rawOb"
+    }
+  ],
+  "data": "{\"raw\":\"SPECI CYYZ 251120Z 25018G25KT 15SM BKN052 M02/M10 A2965 RMK SC7 SLP051\"}",
+  "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$[0].rawOb\",\"reveal_id\":\"raw\"}]",
+  "timestamp": 1798200651576,
+  "additionParams": "{\"algorithmType\":\"proxytls\"}",
+  "attestors": [
+    {
+      "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+      "url": "https://primuslabs.xyz"
+    }
+  ],
+  "signatures": [
+    "0xab303b0f0794050ebfd357cae06d7d344aab678ce35c7c85c4ee2104b1c44c256929501faec6cff7a848cd9a52f25248559cdfe2b35e3aeb64f27022bf8f39721c"
+  ]
+}

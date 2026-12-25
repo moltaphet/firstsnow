@@ -1,0 +1,29 @@
+{
+  "recipient": "0xA17CBCC5247856d538290DE3bf2016189dCef259",
+  "request": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=RJCC&format=json&date=20261225_1130",
+    "header": "",
+    "method": "GET",
+    "body": ""
+  },
+  "reponseResolve": [
+    {
+      "keyName": "raw",
+      "parseType": "",
+      "parsePath": "$[0].rawOb"
+    }
+  ],
+  "data": "{\"raw\":\"METAR RJCC 251130Z 34013KT 1000 R01L/2000N R01R/P2000N -SN FEW004 SCT008 BKN017 M04/M05 Q1001\"}",
+  "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$[0].rawOb\",\"reveal_id\":\"raw\"}]",
+  "timestamp": 1798200649684,
+  "additionParams": "{\"algorithmType\":\"proxytls\"}",
+  "attestors": [
+    {
+      "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+      "url": "https://primuslabs.xyz"
+    }
+  ],
+  "signatures": [
+    "0xd5f21cfbab65b0c7a9e839ff55fce72b20d40af53ad5132a401e75ae3858cf54542a287f0d72bc7d7c71cfb78122550ccae5f2419ba6ca6aef8be1d6ab65997a1b"
+  ]
+}

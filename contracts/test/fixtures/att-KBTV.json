@@ -1,0 +1,29 @@
+{
+  "recipient": "0xA17CBCC5247856d538290DE3bf2016189dCef259",
+  "request": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KBTV&format=json&date=20261225_1154",
+    "header": "",
+    "method": "GET",
+    "body": ""
+  },
+  "reponseResolve": [
+    {
+      "keyName": "raw",
+      "parseType": "",
+      "parsePath": "$[0].rawOb"
+    }
+  ],
+  "data": "{\"raw\":\"METAR KBTV 251154Z 35008KT 1 3/4SM -SN BR FEW005 SCT010 OVC015 00/M01 A2962 RMK AO2 SNE15B20 SLP033 P0002 60033 70160 T00001011 10033 20000 53015 $\"}",
+  "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$[0].rawOb\",\"reveal_id\":\"raw\"}]",
+  "timestamp": 1798200651687,
+  "additionParams": "{\"algorithmType\":\"proxytls\"}",
+  "attestors": [
+    {
+      "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+      "url": "https://primuslabs.xyz"
+    }
+  ],
+  "signatures": [
+    "0x7f0f913c2e3a45310ae506dcee0a671f9e635d068af020f064a34841e7339b967768c958f34985639b5bea3e456a35e4f26ada5faebd610f1999dbdad766f23b1b"
+  ]
+}

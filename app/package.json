@@ -1,0 +1,31 @@
+{
+  "name": "@firstsnow/app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "abi": "node scripts/abi.mjs",
+    "dev": "npm run abi && vite",
+    "build": "npm run abi && tsc --noEmit && vite build",
+    "build:live": "VITE_NETWORK=bsc-testnet npm run build",
+    "dev:live": "VITE_NETWORK=bsc-testnet npm run dev"
+  },
+  "dependencies": {
+    "@primuslabs/zktls-core-sdk": "0.3.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0",
+    "tslib": "2.6.2",
+    "viem": "2.58.14"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  },
+  "overrides": {
+    "ws": "8.23.4"
+  }
+}
