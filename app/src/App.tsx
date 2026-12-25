@@ -5,6 +5,7 @@ import { CITIES, cityOf, code, day, degrees, firstSnow, gift as readGift, gifts 
 import { Globe } from "./ui/Globe";
 import { Mini } from "./ui/Mini";
 import { Note, useTask } from "./ui/parts";
+import { TagString } from "./ui/String";
 
 const fromHash = () => { const m = location.hash.match(/^#gift-(\d+)$/); return m ? Number(m[1]) : null; };
 const isoDay = (t: number) => new Date(t * 1000).toISOString().slice(0, 10);
@@ -123,7 +124,7 @@ export function App() {
         <Globe look={{ seed: station, snowing, gift: !shown ? "closed" : shown.state === "opened" ? "open" : shown.state === "returned" ? "none" : "closed" }} label={`Snow globe of ${cityOf(station)}${snowing ? ", snowing" : ""}`} />
 
         <div className="tagwrap">
-          <svg className="string" viewBox="0 0 300 190" aria-hidden="true"><path d="M4 178C20 40 180 -40 296 74" /><path d="M9 182C60 70 200 20 296 74" /></svg>
+          <TagString />
           <section className="tag" aria-label={shown ? `Gift ${shown.id}` : "A new gift"}>
             {dep === null ? <p>The contract is not deployed here yet.</p> : shown ? (
               <>
