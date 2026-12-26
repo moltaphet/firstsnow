@@ -6,10 +6,10 @@ and the money goes to them. If no snow falls by the date you chose, it comes bac
 
 Live: **https://firstsnow-gray.vercel.app** (BNB Smart Chain testnet)
 
-Status: works end to end on a local chain with real weather and a stand-in signer. Real proofs from
-Primus's production attestor pass the contract tests. The contract is on BNB Smart Chain testnet at
-[`0x60759bec56971061fdbaff1184338445e210e1da`](https://testnet.bscscan.com/address/0x60759bec56971061fdbaff1184338445e210e1da);
-no gift has been opened there yet.
+Status: works end to end on BNB Smart Chain testnet. On 25 December 2026 it snowed in Sapporo, and a
+real Primus proof of the airport's report
+[opened the first gift](https://testnet.bscscan.com/tx/0x9ef76c0c0a0b77bc5efd2866e8fe94ec44c513cb75d01a51e80e33b6d0ac939d).
+Contract: [`0x60759bec56971061fdbaff1184338445e210e1da`](https://testnet.bscscan.com/address/0x60759bec56971061fdbaff1184338445e210e1da).
 
 ## How it works
 
